@@ -1,0 +1,67 @@
+{
+  "name": "roboverse",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Browser-based six-axis robot arm classroom with 3D simulation, forward/inverse kinematics, pick-and-place physics, hand-gesture control, and guided missions.",
+  "license": "MIT",
+  "homepage": "https://robo-arm-blush.vercel.app",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/12errh/Robo-Arm-.git"
+  },
+  "keywords": [
+    "robotics",
+    "robot-arm",
+    "six-axis",
+    "kinematics",
+    "threejs",
+    "nextjs",
+    "react",
+    "typescript",
+    "mediapipe",
+    "hand-tracking",
+    "education",
+    "classroom",
+    "stem",
+    "webgl",
+    "self-hosted"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "test": "bun test",
+    "check": "bun run typecheck && bun run lint && bun test",
+    "clean": "rm -rf .next out tsconfig.tsbuildinfo"
+  },
+  "dependencies": {
+    "@mediapipe/tasks-vision": "^1.4.0",
+    "autoprefixer": "^10.4.21",
+    "clsx": "^2.1.1",
+    "lucide-react": "^0.553.0",
+    "motion": "^12.23.24",
+    "next": "^15.5.31",
+    "postcss": "^8.5.6",
+    "react": "^19.2.1",
+    "react-dom": "^19.2.1",
+    "tailwind-merge": "^3.3.1",
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "@eslint/eslintrc": "^3.3.7",
+    "@tailwindcss/postcss": "4.1.11",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "@types/three": "^0.187.0",
+    "eslint": "9.39.1",
+    "eslint-config-next": "15.5.31",
+    "tailwindcss": "4.1.11",
+    "typescript": "5.9.3"
+  }
+}

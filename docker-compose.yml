@@ -1,0 +1,12 @@
+services:
+  roboverse:
+    build: .
+    image: roboverse:1.0.0
+    container_name: roboverse
+    restart: unless-stopped
+    ports:
+      - "${ROBOVERSE_PORT:-3000}:3000"
+    environment:
+      NODE_ENV: production
+      PORT: 3000
+      HOSTNAME: 0.0.0.0
