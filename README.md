@@ -12,13 +12,28 @@ simulated industrial arm, pick and place payloads, steer it with a virtual or
 camera-tracked hand, and finish by running an automated sequence — all in one
 guided five-mission lesson.
 
-- **Live demo:** <https://robo-arm-blush.vercel.app>
+- **Live demo:** <https://robo-armh.vercel.app>
 - **Self-hosting guide:** [docs/SELF_HOSTING.md](docs/SELF_HOSTING.md)
-- **Presenter & technical guide:** [docs/JUDGE_GUIDE.md](docs/JUDGE_GUIDE.md)
 
 No account, server database, API key, or installation is needed to run a
 class. The simulation, robotics math, classroom logic, and all 3D/vision assets
 run entirely in the browser.
+
+## Screenshots
+
+[![RoboVerse studio showing the six-axis robot arm, workbench, payloads, and control drawer](docs/screenshots/studio.png)](docs/screenshots/studio.png)
+
+| Pick & place | Hand control |
+| --- | --- |
+| [![Pick tab with payload list, gripper control, and auto pick-and-place sequence](docs/screenshots/pick-and-place.png)](docs/screenshots/pick-and-place.png) | [![Hand tab with virtual hand pad and gesture buttons](docs/screenshots/hand-control.png)](docs/screenshots/hand-control.png) |
+
+[![Classroom missions board listing all five guided missions](docs/screenshots/missions.png)](docs/screenshots/missions.png)
+
+<p align="center">
+  <a href="docs/screenshots/mobile.png">
+    <img src="docs/screenshots/mobile.png" width="300" alt="RoboVerse on a phone with the mission bar and Move controls">
+  </a>
+</p>
 
 ## What students do
 
@@ -198,7 +213,7 @@ public/
   models/, env/, mediapipe/, basis/   local 3D, vision, and transcoder assets
 docs/
   SELF_HOSTING.md             deployment, Docker, systemd, HTTPS proxy guide
-  JUDGE_GUIDE.md              presenter script, architecture, and Q&A
+  screenshots/                app screenshots used in this README
 Dockerfile, docker-compose.yml, .dockerignore
 .github/workflows/ci.yml      CI: tests, typecheck, lint, build
 ```

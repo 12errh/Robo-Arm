@@ -4,7 +4,7 @@
   "private": true,
   "description": "Browser-based six-axis robot arm classroom with 3D simulation, forward/inverse kinematics, pick-and-place physics, hand-gesture control, and guided missions.",
   "license": "MIT",
-  "homepage": "https://robo-arm-blush.vercel.app",
+  "homepage": "https://robo-armh.vercel.app",
   "repository": {
     "type": "git",
     "url": "https://github.com/12errh/Robo-Arm-.git"
